@@ -1,0 +1,14 @@
+/* Colours: lavender, plum, white */
+body {
+  background: #efe9f7;
+  color: #33283f;
+  font-family: "Trebuchet MS", sans-serif;
+  line-height: 1.7;
+  margin: 0;
+  padding: 36px 60px;
+  border-left: 18px solid #6b3f82;
+}
+h1 { color: #6b3f82; margin-top: 0; }
+h2 { font-size: 19px; border-bottom: 1px solid #b79bc9; }
+.intro { font-size: 18px; }
+a { color: #6b3f82; font-weight: bold; }
